@@ -5,7 +5,7 @@ The main changes to this repository, newest first. For every small edit, see the
 ## 13 Dec 2026
 
 
-- Removed the numbers from all folder names. For example, `02-Chassis` is now `Chassis` and `09-Mechanisms` is now `Mechanisms`. Links and QR codes that use the old numbered paths no longer open.
+- Removed the numbers from all folder names. For example, `02-Chassis` is now `Chassis` and `09-Mechanisms` is now `Mechanisms`. - Updated the QR codes and printed links in the Mecanum Wheels Presentation (slides 22 and 23, PDF and PowerPoint), the Mecanum Chassis Guide and the Intake Assembly Guide so they open the new folders.
 - Added **Mechanisms**: design guides for linear slides, arm and wrist, claw, transfer and indexer, flywheel launcher, adjustable hood, turret and odometry pods. Each has the maths, a starter Java OpMode (compiles against FTC SDK 12.0.0, not robot tested), a checklist and sources.
 - Added a mechanism calculator, `Mechanisms/Tools/mechanism_calc.py`.
 - Removed the `01-Getting-Started` folder. Its quick start, setup steps and tips for Indian teams are now in the main README.
