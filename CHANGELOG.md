@@ -4,6 +4,7 @@ The main changes to this repository, newest first. For every small edit, see the
 
 ## 13 Dec 2026
 
+- Added 43 images to the README in `assets/images`: chassis and intake renders, shooter photos and a test clip, presentation slides, guide pages, and new diagrams for each mechanism, AprilTag aiming and the shot path.
 
 - Removed the numbers from all folder names. For example, `02-Chassis` is now `Chassis` and `09-Mechanisms` is now `Mechanisms`. Links and QR codes that use the old numbered paths no longer open.
 - Updated the QR codes and printed links in the Mecanum Wheels Presentation (slides 22 and 23, PDF and PowerPoint), the Mecanum Chassis Guide and the Intake Assembly Guide so they open the new folders.

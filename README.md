@@ -22,6 +22,15 @@ Open designs, guides, code and maths to help FTC teams in India build a better r
 
 We started this in Bengaluru, but it is for every FTC team in India. We are students too, so please check our work and tell us when something is wrong. Every guide says clearly what is tested and what is not.
 
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><a href="./Shooter"><img src="assets/images/shooter-photo-full-robot.jpg" alt="V3 shooter built on our robot" width="100%"></a><br><sub>V3 shooter on our robot</sub></td>
+    <td align="center" valign="top" width="33%"><a href="./Shooter/Testing-Photos-and-Videos"><img src="assets/images/shooter-test.gif" alt="Short clip from the first V3 shooter self-test" width="100%"></a><br><sub>From our first shooting self-test</sub></td>
+    <td align="center" valign="top" width="33%"><a href="./Chassis"><img src="assets/images/chassis-render-iso.jpg" alt="Render of the mecanum chassis from the chassis guide" width="100%"></a><br><sub>Mecanum chassis (render)</sub></td>
+  </tr>
+</table>
+
+
 ## Contents
 
 - [Quick start for new teams](#quick-start-for-new-teams)
@@ -143,6 +152,22 @@ The chassis is the base for everything else. We use a mecanum drive.
 
 - **[Mecanum Chassis Guide](./Chassis/Mecanum%20Chassis%20Guide.pdf)** (15 pages, [summary](./Chassis/Mecanum%20Chassis%20Guide.md)). A goBILDA style build with a U-channel frame, 4 x 104 mm GripForce mecanum wheels and 312 RPM Yellow Jacket motors. It covers the parts list, the X roller pattern, wiring, configuration names, motor directions, robot-centric and field-centric Java code, and a first drive checklist. We have not built and tested this exact chassis yet.
 
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="assets/images/chassis-render-iso.jpg" alt="Mecanum chassis, angled view, render" width="100%"><br><sub>Finished chassis (render)</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/chassis-render-top.jpg" alt="Mecanum chassis seen from the top, render" width="100%"><br><sub>Top view (render)</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/chassis-render-frame.jpg" alt="U-channel frame with axles, render" width="100%"><br><sub>Frame and axles (render)</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="assets/images/chassis-render-wheel.jpg" alt="Close-up of a mecanum wheel and motor mount, render" width="100%"><br><sub>Wheel and mount close-up (render)</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/chassis-render-electronics.jpg" alt="Chassis with battery and Control Hub placed, render" width="100%"><br><sub>Battery and Control Hub (render)</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/chassis-render-low.jpg" alt="Mecanum chassis from a low front angle, render" width="100%"><br><sub>Low front view (render)</sub></td>
+  </tr>
+</table>
+
+<sub>Renders from the Mecanum Chassis Guide.</sub>
+
+
 ### Mecanum Wheels Presentation
 
 A 23 slide deck by Aarav J. on what mecanum wheels are, why they help in FTC, and how to program them. It has animated examples that compare tank drive and mecanum drive. The times in those examples are illustrative, not measured.
@@ -153,11 +178,39 @@ A 23 slide deck by Aarav J. on what mecanum wheels are, why they help in FTC, an
 | PDF | [Mecanum Wheels Presentation.pdf](./Chassis/Mecanum%20Wheels%20Presentation.pdf) |
 | PowerPoint | [Mecanum Wheels Presentation.pptx](./Chassis/Mecanum%20Wheels%20Presentation.pptx) |
 
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="assets/images/slide-mecanum-title.jpg" alt="Title slide of the Mecanum Wheels Presentation" width="100%"><br><sub>Mecanum Wheels</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/slide-how-wheel-works.jpg" alt="Slide showing how a mecanum wheel pushes at an angle" width="100%"><br><sub>How a mecanum wheel works</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/slide-forward-sideways.jpg" alt="Slide comparing forward and sideways motion" width="100%"><br><sub>Forward and sideways</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="assets/images/slide-8-basic-moves.jpg" alt="Slide with the 8 basic mecanum moves" width="100%"><br><sub>The 8 basic moves</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/slide-core-equations.jpg" alt="Slide with the four mecanum wheel equations" width="100%"><br><sub>The core equations</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/slide-field-centric.jpg" alt="Slide explaining field-centric drive" width="100%"><br><sub>Field-centric drive</sub></td>
+  </tr>
+</table>
+
+
 ---
 
 ## Intake
 
 The v1 intake roller is 180 mm long, about 30 mm across, with a 7 mm hex hole through its length. Start with [v1 by Aarav Jaisingh](./Intake/v1%20by%20Aarav%20Jaisingh.md). The [Printing Guide](./Intake/Printing%20Guide.md) has the print settings, and [Intake Calculations](./Intake/Intake%20Calculations.md) explains the sizes. The intake is not tested on a robot yet.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="assets/images/intake-render-assembled.jpg" alt="Intake roller mounted between two plates, render" width="100%"><br><sub>Assembled intake (render)</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/intake-render-ball.jpg" alt="Intake roller pulling in a ball, render" width="100%"><br><sub>Picking up POLLEN (render)</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/intake-render-zip-ties.jpg" alt="Foam wrapped roller held with zip ties, render" width="100%"><br><sub>Foam and zip ties (render)</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="assets/images/intake-attachment-iso.jpg" alt="Intake attachment roller, render" width="100%"><br><sub>Intake attachment (render)</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/intake-render-hex-end.jpg" alt="End view of the roller showing the hex hole, render" width="100%"><br><sub>End view with hex hole (render)</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/intake-v1-end.jpg" alt="v1 roller end view drawing with sizes" width="100%"><br><sub>v1 end view with sizes</sub></td>
+  </tr>
+</table>
+
 
 ---
 
@@ -175,6 +228,36 @@ All three are in [Shooter/V3-Shooter-3D-Files](./Shooter/V3-Shooter-3D-Files). P
 
 > Built on a robot. Our first short shooting test clip shows 10 of 11 shots from one spot landing in the target box. This is a self-test, not full test data. Fit numbers are from CAD.
 
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="assets/images/shooter-photo-full-robot.jpg" alt="V3 shooter on the robot, full view" width="100%"><br><sub>Full robot</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/shooter-photo-side.jpg" alt="V3 shooter on the robot, side view" width="100%"><br><sub>Side view</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/shooter-photo-front.jpg" alt="V3 shooter on the robot, front view" width="100%"><br><sub>Front view</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%"><img src="assets/images/shooter-photo-top.jpg" alt="V3 shooter on the robot, top view" width="100%"><br><sub>Top view</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/shooter-photo-closeup.jpg" alt="Close-up of the V3 shooter sheets" width="100%"><br><sub>Close-up</sub></td>
+    <td align="center" valign="top" width="33%"><img src="assets/images/shooter-test.gif" alt="Clip from the first V3 shooter self-test" width="100%"><br><sub>First self-test clip</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%"><img src="assets/images/v3-render-right.jpg" alt="V3 shooter render, right side" width="100%"><br><sub>V3, right side</sub></td>
+    <td align="center" valign="top" width="25%"><img src="assets/images/v3-render-left.jpg" alt="V3 shooter render, left side" width="100%"><br><sub>V3, left side</sub></td>
+    <td align="center" valign="top" width="25%"><img src="assets/images/v3-render-right-close.jpg" alt="V3 shooter render, right side close" width="100%"><br><sub>Right side, close</sub></td>
+    <td align="center" valign="top" width="25%"><img src="assets/images/v3-render-left-close.jpg" alt="V3 shooter render, left side close" width="100%"><br><sub>Left side, close</sub></td>
+  </tr>
+</table>
+
+<sub>Photos and clip from our own build. Renders from the V3 Shooting Assembly Guide.</sub>
+
+<p align="center">
+  <img src="assets/images/slide-v3-shooter.jpg" alt="Slide summarising the V3 shooter" width="70%">
+  <br><sub>The V3 shooter slide from the Mecanum Wheels Presentation</sub>
+</p>
+
+
 There is also an [interactive shooter simulator](https://ftc-shooter-interactive-guide.netlify.app/) that compares V3 with the older V2.
 
 ---
@@ -187,6 +270,12 @@ A camera can find the AprilTags on the field and tell the robot where it is. Thi
 - Move to Java on FTC SDK v12.0 with the [Camera Integration Plan](./Vision-AprilTag/Camera%20Integration%20Plan.md) and the starter OpMode [CameraAimTeleOp.java](./Vision-AprilTag/CameraAimTeleOp.java). Not robot tested yet.
 - Try ideas on a laptop with [FTC-camera(v1).py](./Vision-AprilTag/FTC-camera%28v1%29.py).
 
+<p align="center">
+  <img src="assets/images/diagram-camera-aim.png" alt="Top view diagram of a robot turning to face an AprilTag" width="60%">
+  <br><sub>How AprilTag aiming works (our diagram)</sub>
+</p>
+
+
 ---
 
 ## Upgrade Kits
@@ -198,6 +287,16 @@ A camera can find the AprilTags on the field and tell the robot where it is. Thi
 
 For the intake kit, we mount the attachment on the intake hex shaft, then wrap the foam around it, layer by layer, until it reaches the POLLEN.
 
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%"><a href="./Upgrade-Kits/Shooter-Upgrade-Kit/V3%20Shooting%20Assembly%20Guide.pdf"><img src="assets/images/v3-guide-cover.jpg" alt="Cover page of the V3 Shooting Assembly Guide" width="100%"></a><br><sub>V3 guide cover</sub></td>
+    <td align="center" valign="top" width="25%"><a href="./Upgrade-Kits/Shooter-Upgrade-Kit/V3%20Shooting%20Assembly%20Guide.pdf"><img src="assets/images/v3-guide-kit-contents.jpg" alt="Kit contents page of the V3 Shooting Assembly Guide" width="100%"></a><br><sub>V3 kit contents</sub></td>
+    <td align="center" valign="top" width="25%"><a href="./Upgrade-Kits/Shooter-Upgrade-Kit/V3%20Shooting%20Assembly%20Guide.pdf"><img src="assets/images/v3-guide-step-page.jpg" alt="A step page from the V3 Shooting Assembly Guide" width="100%"></a><br><sub>A V3 step page</sub></td>
+    <td align="center" valign="top" width="25%"><a href="./Upgrade-Kits/Intake-Upgrade-Kit/Intake%20Assembly%20Guide.pdf"><img src="assets/images/intake-kit-contents.jpg" alt="Intake kit contents: attachment, foam and zip ties, render" width="100%"></a><br><sub>Intake kit contents</sub></td>
+  </tr>
+</table>
+
+
 ---
 
 ## Docs and Calculations
@@ -206,6 +305,12 @@ For the intake kit, we mount the attachment on the intake hex shaft, then wrap t
 - [Shooter Trajectory Calculations](./Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md): projectile motion, hood angle and launch speed, the CELL error window, flywheel RPM recovery, air drag and backspin, and shooting while moving, with a worked example and Python.
 
 Key ideas: design the full cycle (pick up, transfer, aim, shoot), cut cycle time, and make it reliable first.
+
+<p align="center">
+  <img src="assets/images/diagram-trajectory.png" alt="Plot of two ball paths, a 25 degree hood at 9.36 m/s and a 54.43 degree hood at 5.01 m/s, both reaching the CELL aim point" width="70%">
+  <br><sub>Two hood angles that reach the same CELL, from the worked example (no drag, launch height assumed)</sub>
+</p>
+
 
 ---
 
@@ -235,6 +340,24 @@ Design guides for the mechanisms most FTC robots need after the chassis. Each pa
 | [Adjustable Hood](./Mechanisms/Adjustable-Hood) | Shooting from more than one spot | [HoodTeleOp.java](./Mechanisms/Adjustable-Hood/HoodTeleOp.java) |
 | [Turret](./Mechanisms/Turret) | Aiming while driving | [TurretTeleOp.java](./Mechanisms/Turret/TurretTeleOp.java) |
 | [Odometry Pods](./Mechanisms/Odometry-Pods) | Accurate Autonomous paths | [ThreeWheelOdometryTest.java](./Mechanisms/Odometry-Pods/ThreeWheelOdometryTest.java) |
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="25%"><a href="./Mechanisms/Linear-Slides"><img src="assets/images/diagram-linear-slides.png" alt="Diagram of a three stage linear slide" width="100%"></a><br><sub>Linear slides</sub></td>
+    <td align="center" valign="top" width="25%"><a href="./Mechanisms/Arm-and-Wrist"><img src="assets/images/diagram-arm.png" alt="Diagram of an arm with a wrist servo and the gravity torque" width="100%"></a><br><sub>Arm and wrist</sub></td>
+    <td align="center" valign="top" width="25%"><a href="./Mechanisms/Claw-and-Gripper"><img src="assets/images/diagram-claw.png" alt="Diagram of a claw gripping a game element" width="100%"></a><br><sub>Claw and gripper</sub></td>
+    <td align="center" valign="top" width="25%"><a href="./Mechanisms/Transfer-and-Indexer"><img src="assets/images/diagram-indexer.png" alt="Diagram of an indexer feeding one ball at a time" width="100%"></a><br><sub>Transfer and indexer</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="25%"><a href="./Mechanisms/Flywheel-Launcher"><img src="assets/images/diagram-flywheel.png" alt="Diagram of a flywheel launcher with a hood" width="100%"></a><br><sub>Flywheel launcher</sub></td>
+    <td align="center" valign="top" width="25%"><a href="./Mechanisms/Adjustable-Hood"><img src="assets/images/diagram-hood.png" alt="Diagram of an adjustable hood giving two shot paths" width="100%"></a><br><sub>Adjustable hood</sub></td>
+    <td align="center" valign="top" width="25%"><a href="./Mechanisms/Turret"><img src="assets/images/diagram-turret.png" alt="Top view diagram of a turret on a chassis" width="100%"></a><br><sub>Turret</sub></td>
+    <td align="center" valign="top" width="25%"><a href="./Mechanisms/Odometry-Pods"><img src="assets/images/diagram-odometry.png" alt="Top view diagram of three odometry pods" width="100%"></a><br><sub>Odometry pods</sub></td>
+  </tr>
+</table>
+
+<sub>Concept diagrams we drew. Click one to open its guide.</sub>
+
 
 The [mechanism calculator](./Mechanisms/Tools/mechanism_calc.py) checks torque, speed and encoder ticks for a slide, arm, turret or flywheel:
 
