@@ -2,7 +2,7 @@
 
 **V3 Rail Guard + 2 Prolabs OP2 (Flex) Sheets**, by Aarav Jaisingh, Prolabs Robotics. For the goBILDA FTC StarterBot 2026-27 (BIOBUZZ).
 
-> **NOT SHOOTING TESTED YET.** The kit has been built on a robot (see the photos), but shooting has not been tested. Fit numbers below are from CAD. Updated 19 Nov 2026: **both OP2 sheets are now fitted**, one on each side of the shooter intake, angled out like a funnel (matches the real build photos). 16 zip ties per robot, no zip tie links. 18 Nov 2026 (very big change): the kit is now **V3 only** (V2 is an older version, not in the kit), no rubber bands, super glue on the sheet front edges, intake plate tilted up a little, U-channels 316 and 317 set to exactly 88mm.
+> **NO FULL SHOOTING TEST DATA YET.** The kit has been built on a robot (see the photos). One short self-test clip shows 10 of 11 shots from one spot landing in the box, but that is not a full test. Fit numbers below are from CAD. Updated 19 Nov 2026: **both OP2 sheets are now fitted**, one on each side of the shooter intake, angled out like a funnel (matches the real build photos). 16 zip ties per robot, no zip tie links. 18 Nov 2026 (very big change): the kit is now **V3 only** (V2 is an older version, not in the kit), no rubber bands, super glue on the sheet front edges, intake plate tilted up a little, U-channels 316 and 317 set to exactly 88mm.
 
 ## What to print (3 files)
 
@@ -130,7 +130,7 @@ Use 100% infill for all parts.
 
 ## Note
 
-This design has been built on a robot but not shooting tested yet. The 0.2mm sheets are very thin and can sag under the ball. Only the 71mm POLLEN ball fits the channel. Please check the fit by hand before competition use and share feedback with us.
+This design has been built on a robot, with only one short self-test shooting clip so far. The 0.2mm sheets are very thin and can sag under the ball. Only the 71mm POLLEN ball fits the channel. Please check the fit by hand before competition use and share feedback with us.
 
 ## Contact
 

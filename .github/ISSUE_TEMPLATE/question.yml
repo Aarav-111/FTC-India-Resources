@@ -1,0 +1,26 @@
+name: Question
+description: Ask about building, printing, wiring or coding something from this repository.
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read the [Help Forum](https://github.com/Aarav-111/FTC-India-Resources/blob/main/08-Help-Forum/README.md) first. For game rules, use the official Competition Manual.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to build or do?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried so far?
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Photos, code or error messages
+      description: Drag images here, or paste code inside triple backticks.

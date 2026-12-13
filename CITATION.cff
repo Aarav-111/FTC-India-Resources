@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these resources in a portfolio, paper or presentation, please cite them as below."
+title: "FTC India Resources"
+abstract: "Open designs, guides, code and maths for FIRST Tech Challenge teams in India."
+type: software
+authors:
+  - given-names: "Aarav"
+    family-names: "Jaisingh"
+license: MIT
+repository-code: "https://github.com/Aarav-111/FTC-India-Resources"
+keywords:
+  - FIRST Tech Challenge
+  - FTC
+  - robotics
+  - BIOBUZZ
+  - India

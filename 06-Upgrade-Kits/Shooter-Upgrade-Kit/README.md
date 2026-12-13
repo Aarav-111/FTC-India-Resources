@@ -33,4 +33,4 @@ The STL files stay in [04-Shooter/V3-Shooter-3D-Files](../../04-Shooter/V3-Shoot
 
 Photos and a walkaround video of the finished V3 shooter are in [Testing-Photos-and-Videos](../../04-Shooter/Testing-Photos-and-Videos).
 
-> Built on a robot, not shooting tested yet. Fit numbers are from CAD.
+> Built on a robot. One short self-test shooting clip so far (10 of 11 shots landed in the box, see [Testing-Photos-and-Videos](../../04-Shooter/Testing-Photos-and-Videos)). No full test data yet. Fit numbers are from CAD.

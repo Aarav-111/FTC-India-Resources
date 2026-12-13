@@ -1,0 +1,33 @@
+name: New resource or mechanism
+description: Suggest a guide, a design or code to add.
+title: "[New]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like to add?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How does it help FTC teams in India?
+  - type: dropdown
+    id: tested
+    attributes:
+      label: Is it tested on a robot?
+      options:
+        - Yes, tested at a competition
+        - Yes, tested in practice
+        - Built, not tested
+        - Design only
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Sharing
+      options:
+        - label: This is my own work, or I have permission to share it, and I have credited every source.
+          required: true

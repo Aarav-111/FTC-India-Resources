@@ -16,4 +16,4 @@ The assembly guide and parts list are in the kit folder:
 
 The maths behind a shot is in [Shooter Trajectory Calculations](../07-Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md).
 
-Print every part at 100% infill. The shooter is built on a robot, but not shooting tested yet. Fit numbers are from CAD.
+Print every part at 100% infill. The shooter is built on a robot. Our first short shooting test clip (in [Testing-Photos-and-Videos](./Testing-Photos-and-Videos)) shows 10 of 11 shots from one spot landing in the box. Full test data is not published yet. Fit numbers are from CAD.

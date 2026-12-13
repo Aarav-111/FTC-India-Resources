@@ -131,7 +131,7 @@ These are the official scoring elements. Our shooter fit checks use these sizes:
 | POLLEN | 71 mm | Fits. CAD shows about 8.5 mm of room per side |
 | NECTAR | 91 mm | About 3 mm too wide. The channel is borderline, so we treat it as **POLLEN only** until we test on a robot |
 
-Those fit numbers are from CAD. The kit has been built on a robot, but **shooting has not been tested yet**. Please check the fit by hand before competition use. Details are in the [BOM and 3D printing Guide](../06-Upgrade-Kits/Shooter-Upgrade-Kit/BOM%20%26%203D%20printing%20Guide.md).
+Those fit numbers are from CAD. The kit has been built on a robot. We have one short self-test shooting clip so far, but **no full shooting test data yet**. Please check the fit by hand before competition use. Details are in the [BOM and 3D printing Guide](../06-Upgrade-Kits/Shooter-Upgrade-Kit/BOM%20%26%203D%20printing%20Guide.md).
 
 The official setup (Section 10.3.1) stages 40 POLLEN and 16 NECTAR (8 red and 8 blue) on the field. That includes 4 POLLEN pre-loaded in each of the 4 robots. The official robot setup rule says robots must start the match contacting 4 pre-loaded POLLEN. POLLEN may be held in or on the robot, or on the tiles as the manual describes. Please read Section 10.3.4 for the exact pre-load wording.
 
@@ -160,7 +160,7 @@ Print practice tags at real size from the official game resources. Tag IDs shoul
 
 **Has the V3 shooter been shooting tested?**
 
-No. It has been built on a robot. We have [photos and a short walkaround video](../04-Shooter/Testing-Photos-and-Videos) of the finished build. Shooting test videos are not online yet. Fit numbers in the guides are from CAD. For the maths behind a shot, see [Shooter Trajectory Calculations](../07-Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md). Those calculations still need to be checked against real shots.
+Only a first self-test so far. It has been built on a robot, and we have [photos and a short walkaround video](../04-Shooter/Testing-Photos-and-Videos) of the finished build. Our [first shooting test clip](../04-Shooter/Testing-Photos-and-Videos/V3%20shooter%20test%20highlights%20%28silent%29.mp4) (about 26 seconds) shows 11 shots in a row from the same spot at a fixed distance: 10 land in the box, and the last one hits the box edge and falls out. That is a short clip, not a full test report, and it was not on a BIOBUZZ field. Fit numbers in the guides are from CAD. For the maths behind a shot, see [Shooter Trajectory Calculations](../07-Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md). Those calculations still need to be checked against real shots.
 
 **Has the camera Java code been tested on a robot?**
 
@@ -181,10 +181,9 @@ It was created by Aarav Jaisingh (Aarav J.), in collaboration with Team R- Facto
 | [03-Intake](../03-Intake) | v1 intake roller STL, the FTC Intake Attachment STL, printing guide, and calculations |
 | [05-Vision-AprilTag](../05-Vision-AprilTag) | Laptop Python app, buying guide, Java integration plan, and starter OpMode |
 | [02-Chassis](../02-Chassis) | Mecanum wheels presentation (PDF, PowerPoint, and Google Slides) and the [Mecanum Chassis Guide](../02-Chassis/Mecanum%20Chassis%20Guide.pdf) |
-| [07-Docs-and-Calculations](../07-Docs-and-Calculations) | Shooting and intake strategy guide, shooter trajectory calculations, and a copy of the mecanum presentation |
+| [07-Docs-and-Calculations](../07-Docs-and-Calculations) | Shooting and intake strategy guide, and shooter trajectory calculations |
+| [09-Mechanisms](../09-Mechanisms) | Design guides and starter Java code for linear slides, arm and wrist, claw, transfer and indexer, flywheel, adjustable hood, turret and odometry pods, plus a mechanism calculator |
 | [Help Forum](./README.md) | This page |
-
-There is also a 1-byte placeholder file at the repo root named `FTC chassis options`. The real chassis materials are in the folder [`02-Chassis`](../02-Chassis) (capital C).
 
 **What is in each kit, and where are the kit files?**
 
@@ -756,7 +755,6 @@ We do not have a full robot wiring diagram in this repository yet. These points 
 - Starting to cut, print or assemble before reading the full guide.
 - Following an old V2 step after the kit became V3 only (18 to 19 Nov 2026). There are no rubber bands, no zip-tie links, and both OP2 sheets are used.
 - Treating the short BOM step list as the full assembly guide. Use the [27-page PDF](../06-Upgrade-Kits/Shooter-Upgrade-Kit/V3%20Shooting%20Assembly%20Guide.pdf).
-- Opening the 1-byte `FTC chassis options` file at the repo root, instead of the folder [`02-Chassis`](../02-Chassis).
 - Putting [`FTC-camera(v1).py`](../05-Vision-AprilTag/FTC-camera%28v1%29.py) on the Control Hub. That file is a laptop tool.
 - Treating CAD fit numbers, example launcher speeds, or untested tilt values as proven match settings.
 - Treating the trajectory maths as a substitute for robot testing. The calculations are a tool. They still need real shots.
@@ -777,7 +775,7 @@ These points come from the [BOM and 3D printing Guide](../06-Upgrade-Kits/Shoote
 - Putting super glue in the wrong place. Use a few small drops (the guide suggests 4 drops per sheet, about 2 mm each, about 20 mm apart) on the front edge of each sheet where it meets the intake plate (floor plate 375). Do not glue the bent part, the slot, the zip ties, or the shooter. Hold 30 to 60 seconds, wait 10 minutes before taping, and allow about 24 hours for full strength.
 - Tilting the intake plate without checking clearance. The CAD suggestion is to raise the back edge (shooter end) about 4 to 5 mm, about 3 degrees more slope, and to keep at least 5 mm under the shooter. Check this on your robot. Use washers under the back screws if the holes do not allow the tilt.
 - Expecting NECTAR (91 mm) to feed through the channel. CAD says it is about 3 mm too wide. Plan for POLLEN unless your own tests say otherwise.
-- Assuming the shooter is competition ready because it is bolted on. It has been built, but not shooting tested.
+- Assuming the shooter is competition ready because it is bolted on. It has been built, and has only one short self-test clip so far.
 - Launching at the downward-facing CELL, or launching into a HIVE that is already tipping, in a way that disrupts the tip. The official manual warns about this.
 
 ### Building the intake
@@ -1118,5 +1116,8 @@ Clear questions get faster and better answers.
 | Mecanum presentation (PDF) | [Mecanum Wheels Presentation.pdf](../02-Chassis/Mecanum%20Wheels%20Presentation.pdf) |
 | Mecanum presentation (PowerPoint) | [Mecanum Wheels Presentation.pptx](../02-Chassis/Mecanum%20Wheels%20Presentation.pptx) |
 | Mecanum presentation (Google Slides) | [Google Slides](https://docs.google.com/presentation/d/10t6m5lrtCYghSzNBLcLgv_6zWi-kxssT0vhTHXqJd7Y/edit) |
+| Mechanism design guides | [09-Mechanisms](../09-Mechanisms) |
+| Mechanism calculator | [mechanism_calc.py](../09-Mechanisms/Tools/mechanism_calc.py) |
+| Contributing guide | [CONTRIBUTING.md](../CONTRIBUTING.md) |
 
 Official docs we relied on include the [BIOBUZZ Competition Manual](https://ftc-resources.firstinspires.org/ftc/game/manual), [FTC Docs](https://ftc-docs.firstinspires.org/), and the sources listed in the [Camera Integration Plan, section 12](../05-Vision-AprilTag/Camera%20Integration%20Plan.md).

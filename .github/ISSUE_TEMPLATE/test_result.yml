@@ -1,0 +1,39 @@
+name: Test result
+description: You built one of our designs on a real robot. Tell us how it went.
+title: "[Test]: "
+labels: ["test result"]
+body:
+  - type: markdown
+    attributes:
+      value: Real test results are the most useful thing you can share. Good or bad, we want to know.
+  - type: dropdown
+    id: design
+    attributes:
+      label: Which design?
+      options:
+        - V3 shooter
+        - Intake upgrade
+        - Mecanum chassis guide
+        - Camera / AprilTag code
+        - A 09-Mechanisms guide
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Robot base, motors, printer and filament, SDK version, anything you changed.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: Numbers if you can, for example "scored 8 of 10 shots from 1.5 m".
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Photos or video links

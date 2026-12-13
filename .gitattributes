@@ -1,0 +1,14 @@
+# Normalise line endings for text files
+* text=auto
+
+# Binary files
+*.stl binary
+*.pdf binary
+*.pptx binary
+*.png binary
+*.jpg binary
+*.mov binary
+*.mp4 binary
+
+# GitHub language stats: the HTML files are generated guide sources
+*.html linguist-documentation

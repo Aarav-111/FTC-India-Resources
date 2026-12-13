@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question (form)
+    url: https://forms.gle/SyWnmo3xL4crevMCA
+    about: The quickest way to ask the maintainers a question.
+  - name: Help Forum
+    url: https://github.com/Aarav-111/FTC-India-Resources/blob/main/08-Help-Forum/README.md
+    about: FAQs, troubleshooting and a glossary. Your answer may already be here.
+  - name: FTC Competition Manual
+    url: https://ftc-resources.firstinspires.org/ftc/game/manual
+    about: The official source for game rules. Rule questions belong with FIRST.
