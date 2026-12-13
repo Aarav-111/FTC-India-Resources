@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please read the [Help Forum](https://github.com/Aarav-111/FTC-India-Resources/blob/main/08-Help-Forum/README.md) first. For game rules, use the official Competition Manual.
+        Please read the [Help Forum](https://github.com/Aarav-111/FTC-India-Resources/blob/main/Help-Forum/README.md) first. For game rules, use the official Competition Manual.
   - type: textarea
     id: goal
     attributes:

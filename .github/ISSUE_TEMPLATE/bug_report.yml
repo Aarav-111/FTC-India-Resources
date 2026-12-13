@@ -10,7 +10,7 @@ body:
     id: file
     attributes:
       label: Which file or page?
-      placeholder: e.g. 04-Shooter/README.md or V3 Shooting Assembly Guide.pdf, page 12
+      placeholder: e.g. Shooter/README.md or V3 Shooting Assembly Guide.pdf, page 12
     validations:
       required: true
   - type: textarea

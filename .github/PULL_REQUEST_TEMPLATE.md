@@ -15,7 +15,7 @@
 
 ## Checklist
 
-- [ ] Files are in the right numbered folder
+- [ ] Files are in the right folder
 - [ ] I added the files to that folder's README table
 - [ ] Untested values are marked "(assumed)", "from CAD" or `TUNE`
 - [ ] Every source is credited with a link, and I have the right to share this

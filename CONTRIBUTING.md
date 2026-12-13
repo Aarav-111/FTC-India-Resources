@@ -17,7 +17,7 @@ Thank you for helping. This repository is for every FTC team in India, and it ge
 
 | You have | Do this |
 |---|---|
-| A question | Read the [Help Forum](./08-Help-Forum/README.md), then use the [question form](https://forms.gle/SyWnmo3xL4crevMCA) or open a **Question** issue |
+| A question | Read the [Help Forum](./Help-Forum/README.md), then use the [question form](https://forms.gle/SyWnmo3xL4crevMCA) or open a **Question** issue |
 | Found a mistake (wrong number, broken link, code that does not compile) | Open a **Bug or mistake** issue, or fix it in a pull request |
 | Tested one of our designs on a real robot | Open a **Test result** issue with photos, video and numbers. This is the most useful help of all |
 | A design, guide or code to share | Open a **New resource** issue first, then a pull request |
@@ -32,20 +32,20 @@ Thank you for helping. This repository is for every FTC team in India, and it ge
 
 ## Folder layout
 
-Put files in the matching numbered folder and add them to that folder's `README.md` table.
+Put files in the matching folder and add them to that folder's `README.md` table.
 
 | Folder | For |
 |---|---|
-| `02-Chassis` | Drive bases |
-| `03-Intake` | Intake designs and print files |
-| `04-Shooter` | Shooter designs, print files, test photos |
-| `05-Vision-AprilTag` | Cameras and vision code |
-| `06-Upgrade-Kits` | Complete kits with assembly guides and parts lists |
-| `07-Docs-and-Calculations` | Strategy and maths |
-| `08-Help-Forum` | FAQs, troubleshooting, glossary |
-| `09-Mechanisms` | Design guides and starter code for other mechanisms |
+| `Chassis` | Drive bases |
+| `Intake` | Intake designs and print files |
+| `Shooter` | Shooter designs, print files, test photos |
+| `Vision-AprilTag` | Cameras and vision code |
+| `Upgrade-Kits` | Complete kits with assembly guides and parts lists |
+| `Docs-and-Calculations` | Strategy and maths |
+| `Help-Forum` | FAQs, troubleshooting, glossary |
+| `Mechanisms` | Design guides and starter code for other mechanisms |
 
-A new mechanism page in `09-Mechanisms` should use the same sections as the others: status box, when to use it, design choices, the maths, starter code, build and test checklist, common mistakes, sources.
+A new mechanism page in `Mechanisms` should use the same sections as the others: status box, when to use it, design choices, the maths, starter code, build and test checklist, common mistakes, sources.
 
 ## How to send a change
 

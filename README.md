@@ -27,14 +27,14 @@ We started this in Bengaluru, but it is for every FTC team in India. We are stud
 - [Quick start for new teams](#quick-start-for-new-teams)
 - [What is in this repository](#what-is-in-this-repository)
 - [Get a copy](#get-a-copy)
-- [02 Chassis](#02-chassis)
-- [03 Intake](#03-intake)
-- [04 Shooter](#04-shooter)
-- [05 Vision and AprilTag](#05-vision-and-apriltag)
-- [06 Upgrade Kits](#06-upgrade-kits)
-- [07 Docs and Calculations](#07-docs-and-calculations)
-- [08 Help Forum](#08-help-forum)
-- [09 Mechanisms](#09-mechanisms)
+- [Chassis](#chassis)
+- [Intake](#intake)
+- [Shooter](#shooter)
+- [Vision and AprilTag](#vision-and-apriltag)
+- [Upgrade Kits](#upgrade-kits)
+- [Docs and Calculations](#docs-and-calculations)
+- [Help Forum](#help-forum)
+- [Mechanisms](#mechanisms)
 - [Tips for Indian FTC teams](#tips-for-indian-ftc-teams)
 - [Test status at a glance](#test-status-at-a-glance)
 - [Contributing](#contributing)
@@ -49,14 +49,14 @@ We started this in Bengaluru, but it is for every FTC team in India. We are stud
 
 | Step | What to do | Open |
 |---|---|---|
-| 1 | Build a drive base | [Mecanum Chassis Guide](./02-Chassis/Mecanum%20Chassis%20Guide.pdf) |
-| 2 | Learn how mecanum wheels move | [Mecanum Wheels Presentation](./02-Chassis/Mecanum%20Wheels%20Presentation.pdf) (23 slides) |
-| 3 | Add the V3 shooter | [V3 Shooting Assembly Guide](./06-Upgrade-Kits/Shooter-Upgrade-Kit/V3%20Shooting%20Assembly%20Guide.pdf) |
-| 4 | Add the intake | [Intake Assembly Guide](./06-Upgrade-Kits/Intake-Upgrade-Kit/Intake%20Assembly%20Guide.pdf) |
-| 5 | Add a camera and AprilTags | [Camera buying Guide](./05-Vision-AprilTag/Camera%20buying%20Guide.md), then the [Camera Integration Plan](./05-Vision-AprilTag/Camera%20Integration%20Plan.md) |
-| 6 | Understand the shooter maths | [Shooter Trajectory Calculations](./07-Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md) |
-| 7 | Plan more mechanisms | [09-Mechanisms](./09-Mechanisms) |
-| 8 | Stuck? | [Help Forum](./08-Help-Forum/README.md), or ask us with the [question form](https://forms.gle/SyWnmo3xL4crevMCA) |
+| 1 | Build a drive base | [Mecanum Chassis Guide](./Chassis/Mecanum%20Chassis%20Guide.pdf) |
+| 2 | Learn how mecanum wheels move | [Mecanum Wheels Presentation](./Chassis/Mecanum%20Wheels%20Presentation.pdf) (23 slides) |
+| 3 | Add the V3 shooter | [V3 Shooting Assembly Guide](./Upgrade-Kits/Shooter-Upgrade-Kit/V3%20Shooting%20Assembly%20Guide.pdf) |
+| 4 | Add the intake | [Intake Assembly Guide](./Upgrade-Kits/Intake-Upgrade-Kit/Intake%20Assembly%20Guide.pdf) |
+| 5 | Add a camera and AprilTags | [Camera buying Guide](./Vision-AprilTag/Camera%20buying%20Guide.md), then the [Camera Integration Plan](./Vision-AprilTag/Camera%20Integration%20Plan.md) |
+| 6 | Understand the shooter maths | [Shooter Trajectory Calculations](./Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md) |
+| 7 | Plan more mechanisms | [Mechanisms](./Mechanisms) |
+| 8 | Stuck? | [Help Forum](./Help-Forum/README.md), or ask us with the [question form](https://forms.gle/SyWnmo3xL4crevMCA) |
 
 A few habits that help:
 
@@ -71,14 +71,14 @@ A few habits that help:
 
 | Folder | What's inside | Start here |
 |---|---|---|
-| [02-Chassis](./02-Chassis) | Mecanum chassis guide and the Mecanum Wheels Presentation | [Mecanum Chassis Guide.pdf](./02-Chassis/Mecanum%20Chassis%20Guide.pdf) |
-| [03-Intake](./03-Intake) | Intake roller STL files, printing guide and calculations | [v1 by Aarav Jaisingh.md](./03-Intake/v1%20by%20Aarav%20Jaisingh.md) |
-| [04-Shooter](./04-Shooter) | V3 shooter print files, theory PDF, build photos and video | [V3-Shooter-3D-Files](./04-Shooter/V3-Shooter-3D-Files) |
-| [05-Vision-AprilTag](./05-Vision-AprilTag) | Camera buying guide, Java AprilTag plan and starter code, Python app | [Camera Integration Plan.md](./05-Vision-AprilTag/Camera%20Integration%20Plan.md) |
-| [06-Upgrade-Kits](./06-Upgrade-Kits) | Shooter and intake upgrade kits with assembly guides and parts lists | [README](./06-Upgrade-Kits/README.md) |
-| [07-Docs-and-Calculations](./07-Docs-and-Calculations) | Strategy guide and full shooter trajectory maths | [Shooter Trajectory Calculations.md](./07-Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md) |
-| [08-Help-Forum](./08-Help-Forum) | FAQs, basics, common mistakes, troubleshooting and a glossary | [README](./08-Help-Forum/README.md) |
-| [09-Mechanisms](./09-Mechanisms) | Guides and starter Java code for slides, arm, claw, indexer, flywheel, hood, turret, odometry, plus a calculator | [README](./09-Mechanisms/README.md) |
+| [Chassis](./Chassis) | Mecanum chassis guide and the Mecanum Wheels Presentation | [Mecanum Chassis Guide.pdf](./Chassis/Mecanum%20Chassis%20Guide.pdf) |
+| [Intake](./Intake) | Intake roller STL files, printing guide and calculations | [v1 by Aarav Jaisingh.md](./Intake/v1%20by%20Aarav%20Jaisingh.md) |
+| [Shooter](./Shooter) | V3 shooter print files, theory PDF, build photos and video | [V3-Shooter-3D-Files](./Shooter/V3-Shooter-3D-Files) |
+| [Vision-AprilTag](./Vision-AprilTag) | Camera buying guide, Java AprilTag plan and starter code, Python app | [Camera Integration Plan.md](./Vision-AprilTag/Camera%20Integration%20Plan.md) |
+| [Upgrade-Kits](./Upgrade-Kits) | Shooter and intake upgrade kits with assembly guides and parts lists | [README](./Upgrade-Kits/README.md) |
+| [Docs-and-Calculations](./Docs-and-Calculations) | Strategy guide and full shooter trajectory maths | [Shooter Trajectory Calculations.md](./Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md) |
+| [Help-Forum](./Help-Forum) | FAQs, basics, common mistakes, troubleshooting and a glossary | [README](./Help-Forum/README.md) |
+| [Mechanisms](./Mechanisms) | Guides and starter Java code for slides, arm, claw, indexer, flywheel, hood, turret, odometry, plus a calculator | [README](./Mechanisms/README.md) |
 | [assets](./assets) | Images used in this README | [banner.svg](./assets/banner.svg) |
 
 Community files: [CONTRIBUTING.md](./CONTRIBUTING.md), [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md), [CHANGELOG.md](./CHANGELOG.md), [CITATION.cff](./CITATION.cff), [LICENSE](./LICENSE).
@@ -87,14 +87,14 @@ Community files: [CONTRIBUTING.md](./CONTRIBUTING.md), [CODE_OF_CONDUCT.md](./CO
 
 ```mermaid
 flowchart LR
-    R[FTC-India-Resources] --> B[02-Chassis]
-    R --> C[03-Intake]
-    R --> D[04-Shooter]
-    R --> E[05-Vision-AprilTag]
-    R --> F[06-Upgrade-Kits]
-    R --> G[07-Docs-and-Calculations]
-    R --> H[08-Help-Forum]
-    R --> M[09-Mechanisms]
+    R[FTC-India-Resources] --> B[Chassis]
+    R --> C[Intake]
+    R --> D[Shooter]
+    R --> E[Vision-AprilTag]
+    R --> F[Upgrade-Kits]
+    R --> G[Docs-and-Calculations]
+    R --> H[Help-Forum]
+    R --> M[Mechanisms]
     B --> B1[Mecanum Chassis Guide]
     B --> B2[Mecanum Wheels Presentation]
     C --> C1[Intake STL files]
@@ -131,7 +131,7 @@ If you do not use Git, click the green **Code** button on GitHub and choose **Do
 
 ---
 
-## 02 Chassis
+## Chassis
 
 The chassis is the base for everything else. We use a mecanum drive.
 
@@ -141,7 +141,7 @@ The chassis is the base for everything else. We use a mecanum drive.
 | Tank drive | Strong pushing power, simple build | Rookie teams and defence |
 | Hybrid or custom | Mix of speed and control | Teams with experience |
 
-- **[Mecanum Chassis Guide](./02-Chassis/Mecanum%20Chassis%20Guide.pdf)** (15 pages, [summary](./02-Chassis/Mecanum%20Chassis%20Guide.md)). A goBILDA style build with a U-channel frame, 4 x 104 mm GripForce mecanum wheels and 312 RPM Yellow Jacket motors. It covers the parts list, the X roller pattern, wiring, configuration names, motor directions, robot-centric and field-centric Java code, and a first drive checklist. We have not built and tested this exact chassis yet.
+- **[Mecanum Chassis Guide](./Chassis/Mecanum%20Chassis%20Guide.pdf)** (15 pages, [summary](./Chassis/Mecanum%20Chassis%20Guide.md)). A goBILDA style build with a U-channel frame, 4 x 104 mm GripForce mecanum wheels and 312 RPM Yellow Jacket motors. It covers the parts list, the X roller pattern, wiring, configuration names, motor directions, robot-centric and field-centric Java code, and a first drive checklist. We have not built and tested this exact chassis yet.
 
 ### Mecanum Wheels Presentation
 
@@ -150,18 +150,18 @@ A 23 slide deck by Aarav J. on what mecanum wheels are, why they help in FTC, an
 | Format | Link |
 |---|---|
 | Google Slides | [Open the deck](https://docs.google.com/presentation/d/10t6m5lrtCYghSzNBLcLgv_6zWi-kxssT0vhTHXqJd7Y/edit) |
-| PDF | [Mecanum Wheels Presentation.pdf](./02-Chassis/Mecanum%20Wheels%20Presentation.pdf) |
-| PowerPoint | [Mecanum Wheels Presentation.pptx](./02-Chassis/Mecanum%20Wheels%20Presentation.pptx) |
+| PDF | [Mecanum Wheels Presentation.pdf](./Chassis/Mecanum%20Wheels%20Presentation.pdf) |
+| PowerPoint | [Mecanum Wheels Presentation.pptx](./Chassis/Mecanum%20Wheels%20Presentation.pptx) |
 
 ---
 
-## 03 Intake
+## Intake
 
-The v1 intake roller is 180 mm long, about 30 mm across, with a 7 mm hex hole through its length. Start with [v1 by Aarav Jaisingh](./03-Intake/v1%20by%20Aarav%20Jaisingh.md). The [Printing Guide](./03-Intake/Printing%20Guide.md) has the print settings, and [Intake Calculations](./03-Intake/Intake%20Calculations.md) explains the sizes. The intake is not tested on a robot yet.
+The v1 intake roller is 180 mm long, about 30 mm across, with a 7 mm hex hole through its length. Start with [v1 by Aarav Jaisingh](./Intake/v1%20by%20Aarav%20Jaisingh.md). The [Printing Guide](./Intake/Printing%20Guide.md) has the print settings, and [Intake Calculations](./Intake/Intake%20Calculations.md) explains the sizes. The intake is not tested on a robot yet.
 
 ---
 
-## 04 Shooter
+## Shooter
 
 The V3 shooter is designed for repeatable shots. A shooter that scores 9 out of 10 times is worth more than a fast one that scores 5 out of 10.
 
@@ -171,7 +171,7 @@ The V3 shooter is designed for repeatable shots. A shooter that scores 9 out of 
 | 2 | `prolabs_plain_sheet_0p2.stl` | OP2 (flex) sheet, print 2 | 88 x 104 x 0.2 mm |
 | 3 | `plate_368_cut_5x5.stl` | Plate 368 replacement | 40 x 40 x 1.5 mm |
 
-All three are in [04-Shooter/V3-Shooter-3D-Files](./04-Shooter/V3-Shooter-3D-Files). Print the rail guard sideways with no supports, so the shooter curve stays smooth. Print the sheet and plate flat. Photos and a walkaround video are in [Testing-Photos-and-Videos](./04-Shooter/Testing-Photos-and-Videos).
+All three are in [Shooter/V3-Shooter-3D-Files](./Shooter/V3-Shooter-3D-Files). Print the rail guard sideways with no supports, so the shooter curve stays smooth. Print the sheet and plate flat. Photos and a walkaround video are in [Testing-Photos-and-Videos](./Shooter/Testing-Photos-and-Videos).
 
 > Built on a robot. Our first short shooting test clip shows 10 of 11 shots from one spot landing in the target box. This is a self-test, not full test data. Fit numbers are from CAD.
 
@@ -179,39 +179,39 @@ There is also an [interactive shooter simulator](https://ftc-shooter-interactive
 
 ---
 
-## 05 Vision and AprilTag
+## Vision and AprilTag
 
 A camera can find the AprilTags on the field and tell the robot where it is. This helps most in Autonomous.
 
-- Pick a webcam with the [Camera buying Guide](./05-Vision-AprilTag/Camera%20buying%20Guide.md).
-- Move to Java on FTC SDK v12.0 with the [Camera Integration Plan](./05-Vision-AprilTag/Camera%20Integration%20Plan.md) and the starter OpMode [CameraAimTeleOp.java](./05-Vision-AprilTag/CameraAimTeleOp.java). Not robot tested yet.
-- Try ideas on a laptop with [FTC-camera(v1).py](./05-Vision-AprilTag/FTC-camera%28v1%29.py).
+- Pick a webcam with the [Camera buying Guide](./Vision-AprilTag/Camera%20buying%20Guide.md).
+- Move to Java on FTC SDK v12.0 with the [Camera Integration Plan](./Vision-AprilTag/Camera%20Integration%20Plan.md) and the starter OpMode [CameraAimTeleOp.java](./Vision-AprilTag/CameraAimTeleOp.java). Not robot tested yet.
+- Try ideas on a laptop with [FTC-camera(v1).py](./Vision-AprilTag/FTC-camera%28v1%29.py).
 
 ---
 
-## 06 Upgrade Kits
+## Upgrade Kits
 
 | Kit | What is in the kit | Guide |
 |---|---|---|
-| [Shooter-Upgrade-Kit](./06-Upgrade-Kits/Shooter-Upgrade-Kit) | 1 V3 shooter, 2 Plate 368 (1 spare), 2 OP2 sheets, electrical tape, zip ties, a small bottle of super glue | [V3 Shooting Assembly Guide](./06-Upgrade-Kits/Shooter-Upgrade-Kit/V3%20Shooting%20Assembly%20Guide.pdf) (27 pages, 15 steps) |
-| [Intake-Upgrade-Kit](./06-Upgrade-Kits/Intake-Upgrade-Kit) | 1 FTC intake attachment, foam, zip ties | [Intake Assembly Guide](./06-Upgrade-Kits/Intake-Upgrade-Kit/Intake%20Assembly%20Guide.pdf) (13 pages, 7 steps) |
+| [Shooter-Upgrade-Kit](./Upgrade-Kits/Shooter-Upgrade-Kit) | 1 V3 shooter, 2 Plate 368 (1 spare), 2 OP2 sheets, electrical tape, zip ties, a small bottle of super glue | [V3 Shooting Assembly Guide](./Upgrade-Kits/Shooter-Upgrade-Kit/V3%20Shooting%20Assembly%20Guide.pdf) (27 pages, 15 steps) |
+| [Intake-Upgrade-Kit](./Upgrade-Kits/Intake-Upgrade-Kit) | 1 FTC intake attachment, foam, zip ties | [Intake Assembly Guide](./Upgrade-Kits/Intake-Upgrade-Kit/Intake%20Assembly%20Guide.pdf) (13 pages, 7 steps) |
 
 For the intake kit, we mount the attachment on the intake hex shaft, then wrap the foam around it, layer by layer, until it reaches the POLLEN.
 
 ---
 
-## 07 Docs and Calculations
+## Docs and Calculations
 
-- [FTC_Shooting_and_Intake_Mechanism.pdf](./07-Docs-and-Calculations/FTC_Shooting_and_Intake_Mechanism.pdf): strategy guide for the shooter and intake.
-- [Shooter Trajectory Calculations](./07-Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md): projectile motion, hood angle and launch speed, the CELL error window, flywheel RPM recovery, air drag and backspin, and shooting while moving, with a worked example and Python.
+- [FTC_Shooting_and_Intake_Mechanism.pdf](./Docs-and-Calculations/FTC_Shooting_and_Intake_Mechanism.pdf): strategy guide for the shooter and intake.
+- [Shooter Trajectory Calculations](./Docs-and-Calculations/Shooter%20Trajectory%20Calculations.md): projectile motion, hood angle and launch speed, the CELL error window, flywheel RPM recovery, air drag and backspin, and shooting while moving, with a worked example and Python.
 
 Key ideas: design the full cycle (pick up, transfer, aim, shoot), cut cycle time, and make it reliable first.
 
 ---
 
-## 08 Help Forum
+## Help Forum
 
-The [Help Forum](./08-Help-Forum/README.md) has FAQs, basics, common mistakes, troubleshooting and a glossary.
+The [Help Forum](./Help-Forum/README.md) has FAQs, basics, common mistakes, troubleshooting and a glossary.
 
 Have a question that is not answered there? Please ask us with the **[question form](https://forms.gle/SyWnmo3xL4crevMCA)**. It helps if you include:
 
@@ -221,25 +221,25 @@ Have a question that is not answered there? Please ask us with the **[question f
 
 ---
 
-## 09 Mechanisms
+## Mechanisms
 
 Design guides for the mechanisms most FTC robots need after the chassis. Each page has design choices, worked maths, a starter Java OpMode, a build and test checklist, common mistakes and sources.
 
 | Mechanism | Helps with | Starter code |
 |---|---|---|
-| [Linear Slides](./09-Mechanisms/Linear-Slides) | Reaching higher scoring spots | [LinearSlideTeleOp.java](./09-Mechanisms/Linear-Slides/LinearSlideTeleOp.java) |
-| [Arm and Wrist](./09-Mechanisms/Arm-and-Wrist) | Picking up and placing in one move | [ArmTeleOp.java](./09-Mechanisms/Arm-and-Wrist/ArmTeleOp.java) |
-| [Claw and Gripper](./09-Mechanisms/Claw-and-Gripper) | Placing an element exactly | [ClawTeleOp.java](./09-Mechanisms/Claw-and-Gripper/ClawTeleOp.java) |
-| [Transfer and Indexer](./09-Mechanisms/Transfer-and-Indexer) | Feeding one ball at a time into the shooter | [IndexerTeleOp.java](./09-Mechanisms/Transfer-and-Indexer/IndexerTeleOp.java) |
-| [Flywheel Launcher](./09-Mechanisms/Flywheel-Launcher) | Steady, closed-loop flywheel speed | [FlywheelTeleOp.java](./09-Mechanisms/Flywheel-Launcher/FlywheelTeleOp.java) |
-| [Adjustable Hood](./09-Mechanisms/Adjustable-Hood) | Shooting from more than one spot | [HoodTeleOp.java](./09-Mechanisms/Adjustable-Hood/HoodTeleOp.java) |
-| [Turret](./09-Mechanisms/Turret) | Aiming while driving | [TurretTeleOp.java](./09-Mechanisms/Turret/TurretTeleOp.java) |
-| [Odometry Pods](./09-Mechanisms/Odometry-Pods) | Accurate Autonomous paths | [ThreeWheelOdometryTest.java](./09-Mechanisms/Odometry-Pods/ThreeWheelOdometryTest.java) |
+| [Linear Slides](./Mechanisms/Linear-Slides) | Reaching higher scoring spots | [LinearSlideTeleOp.java](./Mechanisms/Linear-Slides/LinearSlideTeleOp.java) |
+| [Arm and Wrist](./Mechanisms/Arm-and-Wrist) | Picking up and placing in one move | [ArmTeleOp.java](./Mechanisms/Arm-and-Wrist/ArmTeleOp.java) |
+| [Claw and Gripper](./Mechanisms/Claw-and-Gripper) | Placing an element exactly | [ClawTeleOp.java](./Mechanisms/Claw-and-Gripper/ClawTeleOp.java) |
+| [Transfer and Indexer](./Mechanisms/Transfer-and-Indexer) | Feeding one ball at a time into the shooter | [IndexerTeleOp.java](./Mechanisms/Transfer-and-Indexer/IndexerTeleOp.java) |
+| [Flywheel Launcher](./Mechanisms/Flywheel-Launcher) | Steady, closed-loop flywheel speed | [FlywheelTeleOp.java](./Mechanisms/Flywheel-Launcher/FlywheelTeleOp.java) |
+| [Adjustable Hood](./Mechanisms/Adjustable-Hood) | Shooting from more than one spot | [HoodTeleOp.java](./Mechanisms/Adjustable-Hood/HoodTeleOp.java) |
+| [Turret](./Mechanisms/Turret) | Aiming while driving | [TurretTeleOp.java](./Mechanisms/Turret/TurretTeleOp.java) |
+| [Odometry Pods](./Mechanisms/Odometry-Pods) | Accurate Autonomous paths | [ThreeWheelOdometryTest.java](./Mechanisms/Odometry-Pods/ThreeWheelOdometryTest.java) |
 
-The [mechanism calculator](./09-Mechanisms/Tools/mechanism_calc.py) checks torque, speed and encoder ticks for a slide, arm, turret or flywheel:
+The [mechanism calculator](./Mechanisms/Tools/mechanism_calc.py) checks torque, speed and encoder ticks for a slide, arm, turret or flywheel:
 
 ```bash
-python3 09-Mechanisms/Tools/mechanism_calc.py slide --motor 312 --motors 2 --load-kg 1.5 --spool-mm 38
+python3 Mechanisms/Tools/mechanism_calc.py slide --motor 312 --motors 2 --load-kg 1.5 --spool-mm 38
 ```
 
 > Design guides only. We have not built these mechanisms yet. The Java compiles against FTC SDK 12.0.0, but it is not robot tested.
@@ -266,7 +266,7 @@ python3 09-Mechanisms/Tools/mechanism_calc.py slide --motor 312 --motors 2 --loa
 | Intake upgrade | Not tested on a robot yet |
 | Mecanum chassis guide | Not built and tested by us yet |
 | Camera Java code | Compiled against SDK v12.0. Not robot tested yet |
-| 09-Mechanisms guides and code | Design only. Code compiles against SDK 12.0.0. Not robot tested |
+| Mechanisms guides and code | Design only. Code compiles against SDK 12.0.0. Not robot tested |
 
 Tested something from this repository? Please share your results with a [Test result issue](https://github.com/Aarav-111/FTC-India-Resources/issues/new/choose).
 
@@ -277,7 +277,7 @@ Tested something from this repository? Please share your results with a [Test re
 Found a mistake or have a better design? We would be glad to have your help. Please read [CONTRIBUTING.md](./CONTRIBUTING.md) first. In short:
 
 1. Fork this repository and create a branch.
-2. Put your files in the matching numbered folder, and add them to that folder's README.
+2. Put your files in the matching folder, and add them to that folder's README.
 3. Say clearly what is tested and what is not, and credit every source.
 4. Open a pull request. The template will guide you.
 
@@ -293,8 +293,8 @@ Please follow our [Code of Conduct](./CODE_OF_CONDUCT.md). Questions go to the [
 | V3 shooter files, BOM and assembly guide | Done. First test clip online, full shooting test data planned |
 | Intake Upgrade Kit and assembly guide | Done. Not tested on a robot yet |
 | AprilTag camera buying guide and Java plan | Done. Java not robot tested yet |
-| Mechanism design guides and starter code (09-Mechanisms) | Done. Not built or robot tested yet |
-| Robot test results for the 09-Mechanisms code | Planned |
+| Mechanism design guides and starter code (Mechanisms) | Done. Not built or robot tested yet |
+| Robot test results for the Mechanisms code | Planned |
 | More chassis CAD files | Planned |
 | Improved AprilTag code (v2) | Planned |
 | Autonomous path examples | Planned |
@@ -311,7 +311,7 @@ See [CHANGELOG.md](./CHANGELOG.md) for what changed and when.
 | Created by | Aarav J. |
 | In collaboration with | Team R- Factor (FRC), led by Nilesh Shah |
 
-Thank you to every team and mentor who shares knowledge openly. The 09-Mechanisms guides build on [Game Manual 0 (gm0)](https://gm0.org/), and every page links its sources.
+Thank you to every team and mentor who shares knowledge openly. The Mechanisms guides build on [Game Manual 0 (gm0)](https://gm0.org/), and every page links its sources.
 
 ---
 

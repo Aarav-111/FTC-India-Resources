@@ -15,7 +15,7 @@ body:
         - Intake upgrade
         - Mecanum chassis guide
         - Camera / AprilTag code
-        - A 09-Mechanisms guide
+        - A Mechanisms guide
         - Other
     validations:
       required: true

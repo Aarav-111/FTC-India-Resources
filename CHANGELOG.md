@@ -4,11 +4,13 @@ The main changes to this repository, newest first. For every small edit, see the
 
 ## 13 Dec 2026
 
-- Added **09-Mechanisms**: design guides for linear slides, arm and wrist, claw, transfer and indexer, flywheel launcher, adjustable hood, turret and odometry pods. Each has the maths, a starter Java OpMode (compiles against FTC SDK 12.0.0, not robot tested), a checklist and sources.
-- Added a mechanism calculator, `09-Mechanisms/Tools/mechanism_calc.py`.
+
+- Removed the numbers from all folder names. For example, `02-Chassis` is now `Chassis` and `09-Mechanisms` is now `Mechanisms`. Links and QR codes that use the old numbered paths no longer open.
+- Added **Mechanisms**: design guides for linear slides, arm and wrist, claw, transfer and indexer, flywheel launcher, adjustable hood, turret and odometry pods. Each has the maths, a starter Java OpMode (compiles against FTC SDK 12.0.0, not robot tested), a checklist and sources.
+- Added a mechanism calculator, `Mechanisms/Tools/mechanism_calc.py`.
 - Removed the `01-Getting-Started` folder. Its quick start, setup steps and tips for Indian teams are now in the main README.
 - Added community files: contributing guide, code of conduct, issue and pull request templates, citation file and this changelog.
-- Added a README for `04-Shooter/V3-Shooter-3D-Files`.
+- Added a README for `Shooter/V3-Shooter-3D-Files`.
 - Updated the V3 shooter status across the README, kit pages and Help Forum to mention the first self-test shooting clip (10 of 11 shots landed in the box). Full test data is still to come.
 - Fixed the Mecanum Wheels Presentation slide count (23 slides) and removed notes about the deleted `FTC chassis options` file.
 
